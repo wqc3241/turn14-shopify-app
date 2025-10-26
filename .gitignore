@@ -1,0 +1,7 @@
+# In C:\turn14-shopify-app, create .gitignore with this content:
+node_modules/
+.env
+npm-debug.log
+.DS_Store
+*.log
+.vscode/
